@@ -1,11 +1,16 @@
 riot
-émeut
+riots
+rioter
+rioters
 protest
-manifest
+protester
+protesters
+unrest
 clash
-affront
-loot
-pillage
-incendi
-Nahel
-Nanterre
+clashes
+violence
+looting
+arson
+fire
+burning
+tear gas

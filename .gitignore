@@ -2,6 +2,9 @@
 .env
 *.session
 
+# virtual environment 
+.venv/
+
 # Collected message data
 data/
 

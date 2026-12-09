@@ -1,5 +1,0 @@
-telethon==1.36.0
-pandas==2.2.2
-matplotlib==3.9.0
-python-dotenv==1.0.1
-nest_asyncio==1.6.0
